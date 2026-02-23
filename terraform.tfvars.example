@@ -1,0 +1,11 @@
+aws_region = "us-east-1"
+
+my_ip_cidr = "187.243.203.166/32"
+
+subnet_ip = "172.31.0.0/24"
+
+docker_image = "pao311/nginx-lab:v1"
+
+aws_az = "us-east-1a"
+
+bucket_name = "pca-mybucketlab231120"
